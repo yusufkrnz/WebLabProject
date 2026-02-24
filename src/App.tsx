@@ -23,7 +23,7 @@ function App() {
           <h2>Hakkımda</h2>
           <figure>
             <img src="https://via.placeholder.com/150" alt="Yusuf Kurnaz'ın profil fotoğrafı" />
-            <figcaption>Yusuf Kurnaz - Bilgisayar Mühendisi Adayı</figcaption>
+            <figcaption>Yusuf Kurnaz</figcaption>
           </figure>
           <p>Web teknolojileri ve modern yazılım süreçleri üzerine çalışmalar yapıyorum.</p>
           <h3>Yetenekler</h3>

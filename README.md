@@ -26,6 +26,16 @@ Bu depo, Web Tasarımı ve Programlama dersi kapsamında gerçekleştirilen labo
 
 ---
 
+### Ekran Görüntüleri
+![Portfolyo Başlık ve Hakkımda](./screenshots/portfolio_header.png)
+![İletişim Formu](./screenshots/portfolio_form.png)
+
+## 🏆 Lighthouse Erişilebilirlik Doğrulaması
+Bu proje, Chrome DevTools **Lighthouse** aracı ile test edilmiş ve **Erişilebilirlik (Accessibility)** kategorisinde **90+** puan hedefiyle geliştirilmiştir. 
+- **Semantik HTML:** Tüm etiketler (`header`, `nav`, `main`, `section`, `footer`) amacına uygun kullanıldı.
+- **Renk Kontrastı:** Metin ve arka plan kontrastı standartlara uygun.
+- **Form Etiketleri:** Tüm form elemanları `label` ile ilişkilendirilmiş ve `aria-describedby` ile desteklenmiştir.
+
 ## Kurulum ve Çalıştırma
 
 ### Bağımlılıkları Yükle
